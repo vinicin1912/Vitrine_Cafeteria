@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nome": "Café Especial Arábica Torra Média 250g (Grãos)",
+    "categoria": "Cafés em Grãos",
+    "preco": 42.90,
+    "emEstoque": true,
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrKR6I7KndwwDjxh7OcF0FTHrcPWAyI3DwL2Uh39gBZA&s=10"
+  },
+  {
+    "id": 2,
+    "nome": "Cafeteira Prensa Francesa Vidro Borossilicato 600ml",
+    "categoria": "Métodos de Preparo",
+    "preco": 89.00,
+    "emEstoque": true,
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToRTlSlQPfOGPN7ZAAgCVYZHk6n974IRNuuBaKvkLvrQ&s"
+  },
+  {
+    "id": 3,
+    "nome": "Moedor Manual de Café com Mós de Cerâmica",
+    "categoria": "Acessórios",
+    "preco": 129.90,
+    "emEstoque": false,
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw_TyxmvPSnRoWRmvSXwjZWfIU-3__AAUc_NtfZMhrNQ&s"
+  },
+  {
+    "id": 4,
+    "nome": "Café Bourbon Amarelo Notas de Caramelo 250g",
+    "categoria": "Cafés em Grãos",
+    "preco": 48.50,
+    "emEstoque": true,
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0Zib1QVTB2WZIQxOBH7CaphNKs3LwTqJA_Pe_DNauug&s=10"
+  },
+  {
+    "id": 5,
+    "nome": "Suporte Coador V60 Cerâmica Branca Tamanho 02",
+    "categoria": "Métodos de Preparo",
+    "preco": 74.90,
+    "emEstoque": true,
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuv3HEeMc513HS-D-OHP98UEayGLmMeG5iXtMgyf0R8w&s"
+  },
+  {
+    "id": 6,
+    "nome": "Chaleira Bico de Ganso Aço Inox 1L",
+    "categoria": "Acessórios",
+    "preco": 159.00,
+    "emEstoque": true,
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKIoQ6VCSRKuyOlYVSE689nY7SxowWIUvvUBNIDpY76A&s=10"
+  },
+  {
+    "id": 7,
+    "nome": "Cafeteira Italiana Moka Alumínio 6 Xícaras",
+    "categoria": "Métodos de Preparo",
+    "preco": 95.00,
+    "emEstoque": false,
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDKxUtC1B_30QRWR6Zrr-qHktuJSsNtpY8kXl7lc-Sdg&s"
+  },
+  {
+    "id": 8,
+    "nome": "Kit Filtros de Papel V60 Natural (100 unidades)",
+    "categoria": "Acessórios",
+    "preco": 36.00,
+    "emEstoque": true,
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMcQeQmcJBi-Bk-Eb0uvDSfFTfoW2u2-aB4j7b-4BcGw&s=10"
+  }
+]
