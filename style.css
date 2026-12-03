@@ -13,10 +13,55 @@ body {
 }
 
 header {
-    background-color: #6F4E37;
+    background-color: #123F30;
+    color: #F5E8C9;
+    padding: 15px 40px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Imagem da logo */
+.logo img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 55%;
+}
+
+/* Nome da cafeteria */
+.logo h1 {
+    font-size: 24px;
+}
+
+/* Menu de navegação */
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+/* Links do menu */
+nav a {
+    color: #F5E8C9;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+nav a:hover {
     color: white;
-    padding: 25px;
-    text-align: center;
 }
 
 main {
@@ -101,4 +146,318 @@ ________________________|_______________________________________________________
     font-weight: bold;
     color: #6b4226;
     font-size: 18px;
+}
+
+/* Banner com fundo em degradê */
+.banner {
+    background: linear-gradient(
+        135deg,
+        #123F30,
+        #27634B,
+        #6F4E37
+    );
+
+    color: #F5E8C9;
+    padding: 80px 40px;
+    text-align: center;
+}
+
+/* Painel com efeito Glassmorphism */
+.banner-conteudo {
+    max-width: 750px;
+    margin: 0 auto;
+
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 18px;
+
+    padding: 40px;
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.20);
+}
+
+
+/* Conteúdo do banner */
+.banner-conteudo {
+    max-width: 750px;
+    margin: 100px auto;
+}
+
+/* Título */
+.banner h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+/* Descrição */
+.banner p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Botão do banner */
+.botao-banner {
+    display: inline-block;
+    background-color: #F5E8C9;
+    color: #123F30;
+    padding: 14px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.botao-banner:hover {
+    background-color: #DCC69A;
+    transform: translateY(-3px);
+}
+/* Seção sobre a cafeteria */
+.sobre {
+    background-color: #F5E8C9;
+    padding: 60px 30px;
+    text-align: center;
+}
+
+/* Conteúdo da seção */
+.sobre-conteudo {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Título */
+.sobre h2 {
+    color: #123F30;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Texto */
+.sobre p {
+    color: #6F4E37;
+    font-size: 17px;
+    line-height: 1.8;
+}
+/* Botões dos produtos */
+#vitrine article button {
+    background-color: #123F30;
+    color: #F5E8C9;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+#vitrine article button:hover {
+    background-color: #6F4E37;
+    transform: translateY(-2px);
+}
+
+/* Botão de produto esgotado */
+#vitrine article button:disabled {
+    background-color: #999;
+    color: white;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Controles de quantidade */
+.controle-quantidade {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.controle-quantidade button {
+    background-color: #104734;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.controle-quantidade button:hover {
+    background-color: #1c684d;
+}
+
+/* Botão remover */
+#carrinho-container article > button {
+    background-color: #8b3a3a;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#carrinho-container article > button:hover {
+    background-color: #a94444;
+}
+
+
+/* =================================
+   ESTILIZAÇÃO DO CARRINHO
+================================= */
+
+/* Área que contém os produtos */
+#carrinho-container {
+    max-width: 950px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Cartão de cada produto */
+#carrinho-container article {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+
+    display: grid;
+    grid-template-columns: 130px 1fr auto;
+    grid-template-areas:
+        "imagem nome quantidade"
+        "imagem preco quantidade"
+        "imagem subtotal remover";
+
+    align-items: center;
+    gap: 10px 20px;
+}
+
+/* Imagem do produto */
+#carrinho-container article img {
+    grid-area: imagem;
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
+/* Nome do produto */
+#carrinho-container article h3 {
+    grid-area: nome;
+    font-size: 17px;
+    color: #174b38;
+}
+
+/* Preço unitário */
+#carrinho-container article p:nth-of-type(1) {
+    grid-area: preco;
+    color: #555;
+}
+
+/* Subtotal do produto */
+#carrinho-container article p:nth-of-type(2) {
+    grid-area: subtotal;
+    font-weight: bold;
+    color: #6F4E37;
+}
+
+/* Controles de quantidade */
+.controle-quantidade {
+    grid-area: quantidade;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+/* Botões de quantidade */
+.controle-quantidade button {
+    background-color: #174b38;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 13px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.controle-quantidade button:hover {
+    background-color: #0d382a;
+}
+
+/* Botão remover */
+#carrinho-container article > button {
+    grid-area: remover;
+    background-color: #963d3d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 15px;
+    cursor: pointer;
+}
+
+#carrinho-container article > button:hover {
+    background-color: #702b2b;
+}
+
+/* Resumo da compra */
+#resumo-carrinho {
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+#resumo-carrinho h3 {
+    color: #174b38;
+    margin-bottom: 12px;
+}
+
+#total-carrinho {
+    font-size: 20px;
+    font-weight: bold;
+    color: #6F4E37;
+}
+
+/* Responsividade do carrinho */
+@media (max-width: 600px) {
+
+    #carrinho-container {
+        padding: 10px;
+    }
+
+    #carrinho-container article {
+        grid-template-columns: 90px 1fr;
+        grid-template-areas:
+            "imagem nome"
+            "imagem preco"
+            "quantidade quantidade"
+            "subtotal remover";
+        gap: 12px;
+    }
+
+    #carrinho-container article img {
+        width: 85px;
+        height: 100px;
+    }
+
+    #carrinho-container article h3 {
+        font-size: 14px;
+    }
+
+    .controle-quantidade {
+        justify-content: flex-start;
+    }
+
+    #resumo-carrinho {
+        margin: 20px 10px;
+    }
 }

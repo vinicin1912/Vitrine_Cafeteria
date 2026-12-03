@@ -47,6 +47,47 @@ async function carregarProdutos() {
                 botao.textContent = "Esgotado";
                 botao.disabled = true;
             }
+            else {
+
+    botao.addEventListener("click", () => {
+
+        // Recuperando o carrinho salvo
+        let carrinho = JSON.parse(
+            localStorage.getItem("carrinho")
+        ) || [];
+
+        // Verificando se o produto já está no carrinho
+        let produtoExistente = carrinho.find(
+            item => item.id === produto.id
+        );
+
+        if (produtoExistente) {
+
+            produtoExistente.quantidade++;
+
+        } else {
+
+            carrinho.push({
+                id: produto.id,
+                nome: produto.nome,
+                preco: produto.preco,
+                imagem: produto.imagem,
+                quantidade: 1
+            });
+
+        }
+
+        // Salvando o carrinho atualizado
+        localStorage.setItem(
+            "carrinho",
+            JSON.stringify(carrinho)
+        );
+
+        alert("Produto adicionado ao carrinho!");
+
+    });
+
+}
 
             // Adicionando os elementos ao cartão
             cartao.appendChild(imagem);
